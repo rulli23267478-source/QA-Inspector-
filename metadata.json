@@ -1,0 +1,6 @@
+{
+  "name": "QA Inspector",
+  "description": "Inspector de calidad de código con detección automática de errores, ejecución real de pruebas unitarias y generador de Skill QA Inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
